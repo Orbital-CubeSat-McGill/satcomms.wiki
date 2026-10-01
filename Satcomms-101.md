@@ -1,21 +1,23 @@
-# Introduction to the Space-Ground Communication (SATCOMMS) Project
+## Introduction to the Space-Ground Communication Project
 
 **Author(s):** Santiago Padron
+
 **Created:** Fall 2026
+
 **Updated:** Fall 2026
 
-## Communications Project
+### Communications Project
 
-## RF Basics
-
-
-## On-board Communications
+### RF Basics
 
 
-## Ground Station
+### On-board Communications
 
 
-## What is this project composed of?
+### Ground Station
+
+
+### What is this project composed of?
 
 Many things. In SATCOMMS, you can potentially work on any of the following:
 
