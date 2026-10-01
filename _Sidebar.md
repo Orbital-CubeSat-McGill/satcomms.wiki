@@ -1,0 +1,3 @@
+- :house: [Home](https://github.com/Orbital-CubeSat-McGill/satcomms/wiki)
+- :star: [Onboarding](https://github.com/Orbital-CubeSat-McGill/satcomms/wiki/Onboarding)
+- :satellite: [Satcomms 101](https://github.com/Orbital-CubeSat-McGill/satcomms/wiki/Satcomms-101)
